@@ -1,0 +1,4 @@
+-- Script inicial para criar schema e tabelas mínimas
+-- Crie o banco 'milhas' manualmente no PostgreSQL:
+-- CREATE DATABASE milhas;
+-- O hibernate (spring.jpa.hibernate.ddl-auto=update) criará as tabelas automaticamente.
